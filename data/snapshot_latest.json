@@ -1,9 +1,74 @@
 {
-  "fecha": "2026-11-30T05:04:18.002769+00:00",
+  "fecha": "2026-11-30T20:39:19.254992+00:00",
   "total_pisos": 125,
   "recuento_completo": true,
   "resumen_diario": "2026-11-29",
   "listings": {
+    "2700": {
+      "referencia": "2700",
+      "precio": 238000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Carolinas bajas",
+      "tipo": "Planta baja en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "82 m2",
+      "url": "https://www.inmoparadise.com/ficha/planta-baja/alicante/carolinas-bajas/10473/31004940/es/",
+      "reservado": false
+    },
+    "2701": {
+      "referencia": "2701",
+      "precio": 259000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Santo Domingo",
+      "tipo": "Apartamento en Alicante",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "124 m2",
+      "url": "https://www.inmoparadise.com/ficha/apartamento/alicante/santo-domingo/10473/31006006/es/",
+      "reservado": false
+    },
+    "2600": {
+      "referencia": "2600",
+      "precio": 244950,
+      "precio_anterior": 249950,
+      "bajada_pct": "- 2%",
+      "zona": "Zona La Florida",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "149 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/la-florida/10473/30431639/es/",
+      "reservado": false
+    },
+    "2699": {
+      "referencia": "2699",
+      "precio": 21000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "",
+      "tipo": "Garaje en Alicante situado en la zona de Campoamor, Superficie Construida 11m2.",
+      "habitaciones": null,
+      "banos": null,
+      "m2": "11 m2",
+      "url": "https://www.inmoparadise.com/ficha/garaje/alicante/campoamor/10473/30988613/es/",
+      "reservado": false
+    },
+    "2698": {
+      "referencia": "2698",
+      "precio": 149950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Los Ángeles",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "84 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
+      "reservado": false
+    },
     "2615": {
       "referencia": "2615",
       "precio": 179950,
@@ -41,32 +106,6 @@
       "banos": "1",
       "m2": "83 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/30969998/es/",
-      "reservado": false
-    },
-    "2699": {
-      "referencia": "2699",
-      "precio": 21000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "",
-      "tipo": "Garaje en Alicante situado en la zona de Campoamor, Superficie Construida 11m2.",
-      "habitaciones": null,
-      "banos": null,
-      "m2": "11 m2",
-      "url": "https://www.inmoparadise.com/ficha/garaje/alicante/campoamor/10473/30988613/es/",
-      "reservado": false
-    },
-    "2698": {
-      "referencia": "2698",
-      "precio": 149950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Los Ángeles",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "84 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
       "reservado": false
     },
     "2644": {
@@ -732,19 +771,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/27086859/es/",
       "reservado": false
     },
-    "2600": {
-      "referencia": "2600",
-      "precio": 249950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona La Florida",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "149 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/la-florida/10473/30431639/es/",
-      "reservado": false
-    },
     "2665": {
       "referencia": "2665",
       "precio": 185000,
@@ -795,19 +821,6 @@
       "banos": "2",
       "m2": "118 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30619282/es/",
-      "reservado": false
-    },
-    "2654": {
-      "referencia": "2654",
-      "precio": 145000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Ciudad Elegida",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "75 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-elegida/10473/30630991/es/",
       "reservado": false
     },
     "2657": {
@@ -1185,19 +1198,6 @@
       "banos": "2",
       "m2": "66 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/30404500/es/",
-      "reservado": false
-    },
-    "2610": {
-      "referencia": "2610",
-      "precio": 145000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Ciudad de Asís",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "77 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/30546966/es/",
       "reservado": false
     },
     "2616": {
