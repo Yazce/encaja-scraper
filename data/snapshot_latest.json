@@ -1,9 +1,113 @@
 {
-  "fecha": "2026-12-04T10:04:02.952636+00:00",
-  "total_pisos": 124,
+  "fecha": "2026-12-04T20:05:03.633289+00:00",
+  "total_pisos": 125,
   "recuento_completo": true,
   "resumen_diario": "2026-12-04",
   "listings": {
+    "2709": {
+      "referencia": "2709",
+      "precio": 139950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Virgen del Remedio-Parque lo Morant",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "78 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31063139/es/",
+      "reservado": false
+    },
+    "2600": {
+      "referencia": "2600",
+      "precio": 239950,
+      "precio_anterior": 249950,
+      "bajada_pct": "- 4%",
+      "zona": "Zona La Florida",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "149 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/la-florida/10473/30431639/es/",
+      "reservado": false
+    },
+    "2705": {
+      "referencia": "2705",
+      "precio": 139500,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "84 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31040483/es/",
+      "reservado": false
+    },
+    "2627": {
+      "referencia": "2627",
+      "precio": 270000,
+      "precio_anterior": 295000,
+      "bajada_pct": "- 8%",
+      "zona": "Zona Centro",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "102 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30612930/es/",
+      "reservado": false
+    },
+    "1590": {
+      "referencia": "1590",
+      "precio": 215000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "",
+      "tipo": "Planta baja en Alicante situado en la zona de Altozano, Superficie Construida 113m2, 3 Habitaciones, 2 Baños.",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "113 m2",
+      "url": "https://www.inmoparadise.com/ficha/planta-baja/alicante/altozano/10473/22131863/es/",
+      "reservado": false
+    },
+    "2681": {
+      "referencia": "2681",
+      "precio": 346000,
+      "precio_anterior": 349000,
+      "bajada_pct": "- 1%",
+      "zona": "Zona Garbinet-Parque de las Avenidas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "2",
+      "banos": "2",
+      "m2": "109 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/garbinet-parque-de-las-avenidas/10473/30802479/es/",
+      "reservado": false
+    },
+    "2633": {
+      "referencia": "2633",
+      "precio": 125000,
+      "precio_anterior": 129950,
+      "bajada_pct": "- 4%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Altozano, Superficie Construida 69m2, 3 Habitaciones, 1 Baño.",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "69 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30617165/es/",
+      "reservado": false
+    },
+    "2698": {
+      "referencia": "2698",
+      "precio": 149950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Los Ángeles",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "84 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
+      "reservado": false
+    },
     "2707": {
       "referencia": "2707",
       "precio": 290000,
@@ -225,19 +329,6 @@
       "url": "https://www.inmoparadise.com/ficha/apartamento/alicante/santo-domingo/10473/31006006/es/",
       "reservado": false
     },
-    "2698": {
-      "referencia": "2698",
-      "precio": 149950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Los Ángeles",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "84 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
-      "reservado": false
-    },
     "2667": {
       "referencia": "2667",
       "precio": 179000,
@@ -249,19 +340,6 @@
       "banos": "1",
       "m2": "82 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/30740263/es/",
-      "reservado": false
-    },
-    "2600": {
-      "referencia": "2600",
-      "precio": 244950,
-      "precio_anterior": 249950,
-      "bajada_pct": "- 2%",
-      "zona": "Zona La Florida",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "149 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/la-florida/10473/30431639/es/",
       "reservado": false
     },
     "2699": {
@@ -537,19 +615,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/santo-domingo/10473/30728617/es/",
       "reservado": false
     },
-    "2685": {
-      "referencia": "2685",
-      "precio": 139950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "67 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/30860902/es/",
-      "reservado": false
-    },
     "2628": {
       "referencia": "2628",
       "precio": 204000,
@@ -654,19 +719,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/30658301/es/",
       "reservado": true
     },
-    "1590": {
-      "referencia": "1590",
-      "precio": 215000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Ciudad Jardín",
-      "tipo": "Planta baja en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "113 m2",
-      "url": "https://www.inmoparadise.com/ficha/planta-baja/alicante/ciudad-jardin/10473/22131863/es/",
-      "reservado": false
-    },
     "2678": {
       "referencia": "2678",
       "precio": 305000,
@@ -678,19 +730,6 @@
       "banos": "2",
       "m2": "77 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30771407/es/",
-      "reservado": false
-    },
-    "2681": {
-      "referencia": "2681",
-      "precio": 349000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Garbinet-Parque de las Avenidas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "2",
-      "banos": "2",
-      "m2": "109 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/garbinet-parque-de-las-avenidas/10473/30802479/es/",
       "reservado": false
     },
     "2602": {
@@ -730,19 +769,6 @@
       "banos": "1",
       "m2": "71 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30211158/es/",
-      "reservado": false
-    },
-    "2627": {
-      "referencia": "2627",
-      "precio": 279950,
-      "precio_anterior": 295000,
-      "bajada_pct": "- 5%",
-      "zona": "Zona Centro",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "102 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30612930/es/",
       "reservado": false
     },
     "2617": {
@@ -796,19 +822,6 @@
       "m2": "171 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/vistahermosa/10473/30771210/es/",
       "reservado": false
-    },
-    "2633": {
-      "referencia": "2633",
-      "precio": 125000,
-      "precio_anterior": 129950,
-      "bajada_pct": "- 4%",
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Altozano, Superficie Construida 69m2, 3 Habitaciones, 1 Baño.",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "69 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30617165/es/",
-      "reservado": true
     },
     "2672": {
       "referencia": "2672",
