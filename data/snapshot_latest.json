@@ -1,9 +1,35 @@
 {
-  "fecha": "2026-12-05T05:10:26.543331+00:00",
-  "total_pisos": 125,
+  "fecha": "2026-12-05T16:42:30.683041+00:00",
+  "total_pisos": 127,
   "recuento_completo": true,
   "resumen_diario": "2026-12-04",
   "listings": {
+    "2710": {
+      "referencia": "2710",
+      "precio": 175000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Carolinas Altas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "89 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31067850/es/",
+      "reservado": false
+    },
+    "2708": {
+      "referencia": "2708",
+      "precio": 189950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "75 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
+      "reservado": false
+    },
     "2709": {
       "referencia": "2709",
       "precio": 139950,
