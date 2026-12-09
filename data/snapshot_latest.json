@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-08T22:48:06.508273+00:00",
+  "fecha": "2026-12-09T08:32:11.801683+00:00",
   "total_pisos": 127,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-08",
+  "resumen_diario": "2026-12-09",
   "listings": {
+    "2708": {
+      "referencia": "2708",
+      "precio": 189950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "75 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
+      "reservado": false
+    },
     "2706": {
       "referencia": "2706",
       "precio": 175000,
@@ -54,19 +67,6 @@
       "banos": "1",
       "m2": "68 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31040483/es/",
-      "reservado": false
-    },
-    "2708": {
-      "referencia": "2708",
-      "precio": 189950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Pla del bon repos",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "75 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
       "reservado": false
     },
     "2709": {
