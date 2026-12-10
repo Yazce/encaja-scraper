@@ -1,9 +1,35 @@
 {
-  "fecha": "2026-12-10T01:58:03.460360+00:00",
-  "total_pisos": 126,
+  "fecha": "2026-12-10T19:03:27.390867+00:00",
+  "total_pisos": 125,
   "recuento_completo": true,
   "resumen_diario": "2026-12-09",
   "listings": {
+    "2563": {
+      "referencia": "2563",
+      "precio": 115000,
+      "precio_anterior": 117000,
+      "bajada_pct": "- 2%",
+      "zona": "Zona Colonia Santa Isabel",
+      "tipo": "Piso en San Vicente del Raspeig",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "61 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/san-vicente-del-raspeig/colonia-santa-isabel/10473/30117313/es/",
+      "reservado": false
+    },
+    "2706": {
+      "referencia": "2706",
+      "precio": 175000,
+      "precio_anterior": 179950,
+      "bajada_pct": "- 3%",
+      "zona": "Zona Carolinas Altas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "1",
+      "m2": "97 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31041221/es/",
+      "reservado": false
+    },
     "2711": {
       "referencia": "2711",
       "precio": 375000,
@@ -69,19 +95,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31063139/es/",
       "reservado": false
     },
-    "2710": {
-      "referencia": "2710",
-      "precio": 175000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "89 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31067850/es/",
-      "reservado": false
-    },
     "2708": {
       "referencia": "2708",
       "precio": 189950,
@@ -93,19 +106,6 @@
       "banos": "1",
       "m2": "75 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
-      "reservado": false
-    },
-    "2706": {
-      "referencia": "2706",
-      "precio": 175000,
-      "precio_anterior": 179950,
-      "bajada_pct": "- 3%",
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "1",
-      "m2": "97 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31041221/es/",
       "reservado": false
     },
     "2692": {
@@ -1485,19 +1485,6 @@
       "m2": "97 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/400-viviendas/10473/29952646/es/",
       "reservado": true
-    },
-    "2563": {
-      "referencia": "2563",
-      "precio": 117000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Colonia Santa Isabel",
-      "tipo": "Piso en San Vicente del Raspeig",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "61 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/san-vicente-del-raspeig/colonia-santa-isabel/10473/30117313/es/",
-      "reservado": false
     },
     "2552": {
       "referencia": "2552",
