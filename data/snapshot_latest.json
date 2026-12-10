@@ -1,9 +1,87 @@
 {
-  "fecha": "2026-12-09T08:32:11.801683+00:00",
-  "total_pisos": 127,
+  "fecha": "2026-12-10T01:58:03.460360+00:00",
+  "total_pisos": 126,
   "recuento_completo": true,
   "resumen_diario": "2026-12-09",
   "listings": {
+    "2711": {
+      "referencia": "2711",
+      "precio": 375000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Centro",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "98 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/31087032/es/",
+      "reservado": false
+    },
+    "2698": {
+      "referencia": "2698",
+      "precio": 149950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Los Ángeles",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "84 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
+      "reservado": false
+    },
+    "2630": {
+      "referencia": "2630",
+      "precio": 209950,
+      "precio_anterior": 219950,
+      "bajada_pct": "- 5%",
+      "zona": "Zona Santa ana",
+      "tipo": "Adosado en El rebolledo",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "120 m2",
+      "url": "https://www.inmoparadise.com/ficha/adosado/el-rebolledo/santa-ana/10473/30616661/es/",
+      "reservado": false
+    },
+    "2656": {
+      "referencia": "2656",
+      "precio": 167000,
+      "precio_anterior": 169950,
+      "bajada_pct": "- 2%",
+      "zona": "Zona Carolinas bajas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "61 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-bajas/10473/30642733/es/",
+      "reservado": false
+    },
+    "2709": {
+      "referencia": "2709",
+      "precio": 139950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Virgen del Remedio-Parque lo Morant",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "78 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31063139/es/",
+      "reservado": false
+    },
+    "2710": {
+      "referencia": "2710",
+      "precio": 175000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Carolinas Altas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "89 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31067850/es/",
+      "reservado": false
+    },
     "2708": {
       "referencia": "2708",
       "precio": 189950,
@@ -43,19 +121,6 @@
       "url": "https://www.inmoparadise.com/ficha/adosado/alicante/divina-pastora/10473/30913845/es/",
       "reservado": false
     },
-    "2710": {
-      "referencia": "2710",
-      "precio": 175000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "89 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31067850/es/",
-      "reservado": false
-    },
     "2705": {
       "referencia": "2705",
       "precio": 139500,
@@ -67,19 +132,6 @@
       "banos": "1",
       "m2": "68 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31040483/es/",
-      "reservado": false
-    },
-    "2709": {
-      "referencia": "2709",
-      "precio": 139950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Virgen del Remedio-Parque lo Morant",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "78 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31063139/es/",
       "reservado": false
     },
     "2600": {
@@ -145,19 +197,6 @@
       "banos": "1",
       "m2": "69 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30617165/es/",
-      "reservado": false
-    },
-    "2698": {
-      "referencia": "2698",
-      "precio": 149950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Los Ángeles",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "84 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30978951/es/",
       "reservado": false
     },
     "2707": {
@@ -354,19 +393,6 @@
       "m2": "119 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/30602023/es/",
       "reservado": true
-    },
-    "2701": {
-      "referencia": "2701",
-      "precio": 259000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Santo Domingo",
-      "tipo": "Apartamento en Alicante",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "124 m2",
-      "url": "https://www.inmoparadise.com/ficha/apartamento/alicante/santo-domingo/10473/31006006/es/",
-      "reservado": false
     },
     "2667": {
       "referencia": "2667",
@@ -901,19 +927,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/san-anton/10473/30729828/es/",
       "reservado": false
     },
-    "2656": {
-      "referencia": "2656",
-      "precio": 169950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Carolinas bajas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "61 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-bajas/10473/30642733/es/",
-      "reservado": false
-    },
     "2637": {
       "referencia": "2637",
       "precio": 244950,
@@ -1135,19 +1148,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30616878/es/",
       "reservado": false
     },
-    "2630": {
-      "referencia": "2630",
-      "precio": 209950,
-      "precio_anterior": 219950,
-      "bajada_pct": "- 5%",
-      "zona": "Zona Santa ana",
-      "tipo": "Adosado en El rebolledo",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "120 m2",
-      "url": "https://www.inmoparadise.com/ficha/adosado/el-rebolledo/santa-ana/10473/30616661/es/",
-      "reservado": false
-    },
     "2625": {
       "referencia": "2625",
       "precio": 165000,
@@ -1159,19 +1159,6 @@
       "banos": "2",
       "m2": "87 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/juan-xxiii/10473/30612067/es/",
-      "reservado": false
-    },
-    "2594": {
-      "referencia": "2594",
-      "precio": 242000,
-      "precio_anterior": 249950,
-      "bajada_pct": "- 3%",
-      "zona": "Zona Benalua",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "111 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/30370078/es/",
       "reservado": false
     },
     "2624": {
