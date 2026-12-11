@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-10T19:03:27.390867+00:00",
+  "fecha": "2026-12-11T09:56:26.116724+00:00",
   "total_pisos": 125,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-09",
+  "resumen_diario": "2026-12-11",
   "listings": {
+    "2708": {
+      "referencia": "2708",
+      "precio": 189950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "75 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
+      "reservado": false
+    },
     "2563": {
       "referencia": "2563",
       "precio": 115000,
@@ -93,19 +106,6 @@
       "banos": "1",
       "m2": "78 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31063139/es/",
-      "reservado": false
-    },
-    "2708": {
-      "referencia": "2708",
-      "precio": 189950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Pla del bon repos",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "75 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
       "reservado": false
     },
     "2692": {
