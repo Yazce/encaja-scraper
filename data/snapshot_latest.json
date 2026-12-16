@@ -1,9 +1,139 @@
 {
-  "fecha": "2026-12-16T09:02:48.302020+00:00",
+  "fecha": "2026-12-16T20:35:37.798697+00:00",
   "total_pisos": 128,
   "recuento_completo": true,
   "resumen_diario": "2026-12-16",
   "listings": {
+    "2714": {
+      "referencia": "2714",
+      "precio": 135000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona El Acequión - Los Náufragos",
+      "tipo": "Planta baja en Torrevieja",
+      "habitaciones": "2",
+      "banos": "1",
+      "m2": "72 m2",
+      "url": "https://www.inmoparadise.com/ficha/planta-baja/torrevieja/el-acequion-los-naufragos/10473/31107277/es/",
+      "reservado": false
+    },
+    "2716": {
+      "referencia": "2716",
+      "precio": 169950,
+      "precio_anterior": 199950,
+      "bajada_pct": "- 15%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Campoamor, Superficie Construida 95m2, 4 Habitaciones, 1 Baño.",
+      "habitaciones": "4",
+      "banos": "1",
+      "m2": "95 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/campoamor/10473/31114761/es/",
+      "reservado": false
+    },
+    "2729": {
+      "referencia": "2729",
+      "precio": 177950,
+      "precio_anterior": 179950,
+      "bajada_pct": "- 1%",
+      "zona": "Zona Los angeles",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "108 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/31140315/es/",
+      "reservado": false
+    },
+    "2728": {
+      "referencia": "2728",
+      "precio": 119950,
+      "precio_anterior": 129950,
+      "bajada_pct": "- 8%",
+      "zona": "Zona Virgen del Remedio-Parque lo Morant",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "1",
+      "m2": "112 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31140206/es/",
+      "reservado": false
+    },
+    "2727": {
+      "referencia": "2727",
+      "precio": 165000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Ciudad de Asís",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "103 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/31140074/es/",
+      "reservado": false
+    },
+    "2726": {
+      "referencia": "2726",
+      "precio": 145000,
+      "precio_anterior": 149950,
+      "bajada_pct": "- 3%",
+      "zona": "Zona Carolinas bajas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "2",
+      "banos": "1",
+      "m2": "74 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-bajas/10473/31139977/es/",
+      "reservado": false
+    },
+    "2725": {
+      "referencia": "2725",
+      "precio": 114950,
+      "precio_anterior": 125950,
+      "bajada_pct": "- 9%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Altozano, Superficie Construida 71m2, 3 Habitaciones, 1 Baño.",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "71 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/31138307/es/",
+      "reservado": false
+    },
+    "2724": {
+      "referencia": "2724",
+      "precio": 115000,
+      "precio_anterior": 117000,
+      "bajada_pct": "- 2%",
+      "zona": "Zona Colonia Santa Isabel",
+      "tipo": "Piso en San Vicente del Raspeig",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "61 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/san-vicente-del-raspeig/colonia-santa-isabel/10473/31137889/es/",
+      "reservado": false
+    },
+    "2661": {
+      "referencia": "2661",
+      "precio": 149950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Garbinet-Parque de las Avenidas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "2",
+      "banos": "1",
+      "m2": "75 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/garbinet-parque-de-las-avenidas/10473/30659934/es/",
+      "reservado": true
+    },
+    "2708": {
+      "referencia": "2708",
+      "precio": 186000,
+      "precio_anterior": 189950,
+      "bajada_pct": "- 2%",
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "75 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
+      "reservado": false
+    },
     "2723": {
       "referencia": "2723",
       "precio": 169950,
@@ -30,19 +160,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31107317/es/",
       "reservado": false
     },
-    "2714": {
-      "referencia": "2714",
-      "precio": 135000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona El Acequión - Los Náufragos",
-      "tipo": "Planta baja en Torrevieja",
-      "habitaciones": "2",
-      "banos": "1",
-      "m2": "72 m2",
-      "url": "https://www.inmoparadise.com/ficha/planta-baja/torrevieja/el-acequion-los-naufragos/10473/31107277/es/",
-      "reservado": false
-    },
     "2713": {
       "referencia": "2713",
       "precio": 170000,
@@ -67,19 +184,6 @@
       "banos": "2",
       "m2": "158 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/pau-v/10473/30885848/es/",
-      "reservado": false
-    },
-    "2716": {
-      "referencia": "2716",
-      "precio": 179950,
-      "precio_anterior": 199950,
-      "bajada_pct": "- 10%",
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Campoamor, Superficie Construida 95m2, 4 Habitaciones, 1 Baño.",
-      "habitaciones": "4",
-      "banos": "1",
-      "m2": "95 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/campoamor/10473/31114761/es/",
       "reservado": false
     },
     "2719": {
@@ -199,19 +303,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/30969998/es/",
       "reservado": false
     },
-    "2708": {
-      "referencia": "2708",
-      "precio": 189950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Pla del bon repos",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "75 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31061748/es/",
-      "reservado": false
-    },
     "2614": {
       "referencia": "2614",
       "precio": 224950,
@@ -262,19 +353,6 @@
       "banos": "1",
       "m2": "103 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/27086859/es/",
-      "reservado": false
-    },
-    "2563": {
-      "referencia": "2563",
-      "precio": 115000,
-      "precio_anterior": 117000,
-      "bajada_pct": "- 2%",
-      "zona": "Zona Colonia Santa Isabel",
-      "tipo": "Piso en San Vicente del Raspeig",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "61 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/san-vicente-del-raspeig/colonia-santa-isabel/10473/30117313/es/",
       "reservado": false
     },
     "2706": {
@@ -522,19 +600,6 @@
       "banos": "1",
       "m2": "96 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/campoamor/10473/30770449/es/",
-      "reservado": false
-    },
-    "2661": {
-      "referencia": "2661",
-      "precio": 149950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Garbinet-Parque de las Avenidas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "2",
-      "banos": "1",
-      "m2": "75 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/garbinet-parque-de-las-avenidas/10473/30659934/es/",
       "reservado": false
     },
     "2658": {
@@ -979,19 +1044,6 @@
       "url": "https://www.inmoparadise.com/ficha/atico-duplex/alicante/carolinas-altas/10473/30620807/es/",
       "reservado": false
     },
-    "2571": {
-      "referencia": "2571",
-      "precio": 114950,
-      "precio_anterior": 125950,
-      "bajada_pct": "- 9%",
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Altozano, Superficie Construida 71m2, 3 Habitaciones, 1 Baño.",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "71 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/30211158/es/",
-      "reservado": false
-    },
     "2617": {
       "referencia": "2617",
       "precio": 179950,
@@ -1382,19 +1434,6 @@
       "url": "https://www.inmoparadise.com/ficha/casa/alicante/carolinas-altas/10473/30430702/es/",
       "reservado": false
     },
-    "2587": {
-      "referencia": "2587",
-      "precio": 177950,
-      "precio_anterior": 179950,
-      "bajada_pct": "- 1%",
-      "zona": "Zona Los Ángeles",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "108 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles/10473/30336637/es/",
-      "reservado": false
-    },
     "2559": {
       "referencia": "2559",
       "precio": 119950,
@@ -1407,19 +1446,6 @@
       "m2": "80 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-elegida/10473/30022170/es/",
       "reservado": true
-    },
-    "2584": {
-      "referencia": "2584",
-      "precio": 119950,
-      "precio_anterior": 129950,
-      "bajada_pct": "- 8%",
-      "zona": "Zona Virgen del Remedio-Parque lo Morant",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "1",
-      "m2": "112 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/30311709/es/",
-      "reservado": false
     },
     "2573": {
       "referencia": "2573",
@@ -1434,19 +1460,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/juan-xxiii/10473/30250775/es/",
       "reservado": true
     },
-    "2582": {
-      "referencia": "2582",
-      "precio": 165000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Ciudad de Asís",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "103 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/30291810/es/",
-      "reservado": false
-    },
     "2568": {
       "referencia": "2568",
       "precio": 199950,
@@ -1459,19 +1472,6 @@
       "m2": "93 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/alipark/10473/30184684/es/",
       "reservado": true
-    },
-    "2572": {
-      "referencia": "2572",
-      "precio": 145000,
-      "precio_anterior": 149950,
-      "bajada_pct": "- 3%",
-      "zona": "Zona Carolinas bajas",
-      "tipo": "Ático en Alicante",
-      "habitaciones": "2",
-      "banos": "1",
-      "m2": "74 m2",
-      "url": "https://www.inmoparadise.com/ficha/atico/alicante/carolinas-bajas/10473/30212402/es/",
-      "reservado": false
     },
     "2591": {
       "referencia": "2591",
