@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-17T10:42:27.788793+00:00",
+  "fecha": "2026-12-17T17:27:23.517610+00:00",
   "total_pisos": 128,
   "recuento_completo": true,
   "resumen_diario": "2026-12-17",
   "listings": {
+    "2644": {
+      "referencia": "2644",
+      "precio": 175000,
+      "precio_anterior": 189950,
+      "bajada_pct": "- 8%",
+      "zona": "Zona Santo Domingo",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "80 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/santo-domingo/10473/30620194/es/",
+      "reservado": false
+    },
     "2714": {
       "referencia": "2714",
       "precio": 135000,
@@ -717,19 +730,6 @@
       "banos": "1",
       "m2": "80 m2",
       "url": "https://www.inmoparadise.com/ficha/atico/alicante/altozano/10473/30353048/es/",
-      "reservado": false
-    },
-    "2644": {
-      "referencia": "2644",
-      "precio": 175000,
-      "precio_anterior": 189950,
-      "bajada_pct": "- 8%",
-      "zona": "Zona Santo Domingo",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "80 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/santo-domingo/10473/30620194/es/",
       "reservado": false
     },
     "2632": {
