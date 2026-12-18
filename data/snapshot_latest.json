@@ -1,9 +1,35 @@
 {
-  "fecha": "2026-12-18T10:12:51.061885+00:00",
+  "fecha": "2026-12-18T17:06:00.432179+00:00",
   "total_pisos": 128,
   "recuento_completo": true,
   "resumen_diario": "2026-12-18",
   "listings": {
+    "2715": {
+      "referencia": "2715",
+      "precio": 160000,
+      "precio_anterior": 166000,
+      "bajada_pct": "- 4%",
+      "zona": "Zona Carolinas Altas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "86 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31107317/es/",
+      "reservado": false
+    },
+    "2676": {
+      "referencia": "2676",
+      "precio": 225000,
+      "precio_anterior": 239950,
+      "bajada_pct": "- 6%",
+      "zona": "Zona Benalua",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "104 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/30770650/es/",
+      "reservado": false
+    },
     "2644": {
       "referencia": "2644",
       "precio": 175000,
@@ -158,19 +184,6 @@
       "banos": "1",
       "m2": "53 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/31116680/es/",
-      "reservado": false
-    },
-    "2715": {
-      "referencia": "2715",
-      "precio": 166000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "86 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31107317/es/",
       "reservado": false
     },
     "2713": {
@@ -938,19 +951,6 @@
       "banos": "1",
       "m2": "28 m2",
       "url": "https://www.inmoparadise.com/ficha/local-comercial/alicante/los-angeles/10473/30867579/es/",
-      "reservado": false
-    },
-    "2676": {
-      "referencia": "2676",
-      "precio": 225000,
-      "precio_anterior": 239950,
-      "bajada_pct": "- 6%",
-      "zona": "Zona Benalua",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "104 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/30770650/es/",
       "reservado": false
     },
     "2684": {
