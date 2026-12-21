@@ -1,9 +1,35 @@
 {
-  "fecha": "2026-12-21T11:22:42.772292+00:00",
-  "total_pisos": 130,
+  "fecha": "2026-12-21T20:35:40.232694+00:00",
+  "total_pisos": 131,
   "recuento_completo": true,
   "resumen_diario": "2026-12-21",
   "listings": {
+    "2732": {
+      "referencia": "2732",
+      "precio": 420000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Garbinet-Parque de las Avenidas",
+      "tipo": "Ático en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "138 m2",
+      "url": "https://www.inmoparadise.com/ficha/atico/alicante/garbinet-parque-de-las-avenidas/10473/31173795/es/",
+      "reservado": false
+    },
+    "2662": {
+      "referencia": "2662",
+      "precio": 229950,
+      "precio_anterior": 244950,
+      "bajada_pct": "- 6%",
+      "zona": "",
+      "tipo": "Ático en San Vicente del Raspeig, Superficie Construida 120m2, 3 Habitaciones, 2 Baños, Ascensor.",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "120 m2",
+      "url": "https://www.inmoparadise.com/ficha/atico/san-vicente-del-raspeig/san-vicente-del-raspeig/10473/30704218/es/",
+      "reservado": false
+    },
     "2731": {
       "referencia": "2731",
       "precio": 195000,
@@ -926,19 +952,6 @@
       "m2": "102 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/los-angeles-tombola-san-nicolas/10473/29926164/es/",
       "reservado": true
-    },
-    "2662": {
-      "referencia": "2662",
-      "precio": 239950,
-      "precio_anterior": 244950,
-      "bajada_pct": "- 2%",
-      "zona": "",
-      "tipo": "Ático en San Vicente del Raspeig, Superficie Construida 120m2, 3 Habitaciones, 2 Baños, Ascensor.",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "120 m2",
-      "url": "https://www.inmoparadise.com/ficha/atico/san-vicente-del-raspeig/san-vicente-del-raspeig/10473/30704218/es/",
-      "reservado": false
     },
     "2663": {
       "referencia": "2663",
