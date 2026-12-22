@@ -1,9 +1,61 @@
 {
-  "fecha": "2026-12-22T15:26:28.723897+00:00",
-  "total_pisos": 131,
+  "fecha": "2026-12-22T21:11:23.332799+00:00",
+  "total_pisos": 134,
   "recuento_completo": true,
   "resumen_diario": "2026-12-21",
   "listings": {
+    "2736": {
+      "referencia": "2736",
+      "precio": 280000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Centro",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "1",
+      "banos": "1",
+      "m2": "65 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/31190906/es/",
+      "reservado": false
+    },
+    "2730": {
+      "referencia": "2730",
+      "precio": 239950,
+      "precio_anterior": 240000,
+      "bajada_pct": "- 0%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Carolinas Altas, Superficie Construida 127m2, 4 Habitaciones, 2 Baños.",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "127 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31157896/es/",
+      "reservado": false
+    },
+    "2734": {
+      "referencia": "2734",
+      "precio": 319950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Paus",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "105 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
+      "reservado": false
+    },
+    "2735": {
+      "referencia": "2735",
+      "precio": 189950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Altozano",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "101 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/31188229/es/",
+      "reservado": false
+    },
     "2662": {
       "referencia": "2662",
       "precio": 236950,
@@ -67,19 +119,6 @@
       "banos": "1",
       "m2": "69 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/31159568/es/",
-      "reservado": false
-    },
-    "2730": {
-      "referencia": "2730",
-      "precio": 239950,
-      "precio_anterior": 240000,
-      "bajada_pct": "- 0%",
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Carolinas Altas, Superficie Construida 127m2, 4 Habitaciones, 2 Baños.",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "127 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31157896/es/",
       "reservado": false
     },
     "2715": {
