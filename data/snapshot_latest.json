@@ -1,9 +1,35 @@
 {
-  "fecha": "2026-12-23T11:13:08.101560+00:00",
+  "fecha": "2026-12-23T18:25:33.658135+00:00",
   "total_pisos": 134,
   "recuento_completo": true,
   "resumen_diario": "2026-12-23",
   "listings": {
+    "2631": {
+      "referencia": "2631",
+      "precio": 360000,
+      "precio_anterior": 385000,
+      "bajada_pct": "- 6%",
+      "zona": "Zona Centro",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "138 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30616878/es/",
+      "reservado": false
+    },
+    "2735": {
+      "referencia": "2735",
+      "precio": 189950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Altozano",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "101 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/31188229/es/",
+      "reservado": false
+    },
     "2706": {
       "referencia": "2706",
       "precio": 169950,
@@ -54,19 +80,6 @@
       "banos": "2",
       "m2": "105 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
-      "reservado": false
-    },
-    "2735": {
-      "referencia": "2735",
-      "precio": 189950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Altozano",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "101 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/altozano/10473/31188229/es/",
       "reservado": false
     },
     "2662": {
@@ -1393,19 +1406,6 @@
       "banos": "1",
       "m2": "80 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/30617293/es/",
-      "reservado": false
-    },
-    "2631": {
-      "referencia": "2631",
-      "precio": 385000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Centro",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "2",
-      "m2": "138 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/centro/10473/30616878/es/",
       "reservado": false
     },
     "2625": {
