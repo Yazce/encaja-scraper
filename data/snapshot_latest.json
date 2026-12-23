@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-23T04:00:12.210497+00:00",
+  "fecha": "2026-12-23T11:13:08.101560+00:00",
   "total_pisos": 134,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-21",
+  "resumen_diario": "2026-12-23",
   "listings": {
+    "2706": {
+      "referencia": "2706",
+      "precio": 169950,
+      "precio_anterior": 179950,
+      "bajada_pct": "- 6%",
+      "zona": "Zona Carolinas Altas",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "4",
+      "banos": "1",
+      "m2": "97 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31041221/es/",
+      "reservado": false
+    },
     "2736": {
       "referencia": "2736",
       "precio": 280000,
@@ -484,19 +497,6 @@
       "m2": "115 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/san-vicente-del-raspeig/san-vicente-del-raspeig/10473/30832334/es/",
       "reservado": true
-    },
-    "2706": {
-      "referencia": "2706",
-      "precio": 175000,
-      "precio_anterior": 179950,
-      "bajada_pct": "- 3%",
-      "zona": "Zona Carolinas Altas",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "4",
-      "banos": "1",
-      "m2": "97 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31041221/es/",
-      "reservado": false
     },
     "2711": {
       "referencia": "2711",
