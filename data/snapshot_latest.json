@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-28T03:53:23.645347+00:00",
+  "fecha": "2026-12-28T12:41:16.109949+00:00",
   "total_pisos": 134,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-27",
+  "resumen_diario": "2026-12-28",
   "listings": {
+    "2705": {
+      "referencia": "2705",
+      "precio": 139500,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Pla del bon repos",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "68 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31040483/es/",
+      "reservado": true
+    },
     "2631": {
       "referencia": "2631",
       "precio": 360000,
@@ -587,19 +600,6 @@
       "banos": "2",
       "m2": "160 m2",
       "url": "https://www.inmoparadise.com/ficha/adosado/alicante/divina-pastora/10473/30913845/es/",
-      "reservado": false
-    },
-    "2705": {
-      "referencia": "2705",
-      "precio": 139500,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Pla del bon repos",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "68 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/pla-del-bon-repos/10473/31040483/es/",
       "reservado": false
     },
     "2600": {
