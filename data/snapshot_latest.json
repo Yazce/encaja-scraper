@@ -1,9 +1,48 @@
 {
-  "fecha": "2026-12-29T00:22:58.064829+00:00",
-  "total_pisos": 135,
+  "fecha": "2026-12-29T11:51:14.640166+00:00",
+  "total_pisos": 136,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-28",
+  "resumen_diario": "2026-12-29",
   "listings": {
+    "2734": {
+      "referencia": "2734",
+      "precio": 319950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Paus",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "105 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
+      "reservado": false
+    },
+    "2738": {
+      "referencia": "2738",
+      "precio": 425000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Tómbola - Rabasa",
+      "tipo": "Casa en Alicante",
+      "habitaciones": "5",
+      "banos": "3",
+      "m2": "287 m2",
+      "url": "https://www.inmoparadise.com/ficha/casa/alicante/tombola-rabasa/10473/31222880/es/",
+      "reservado": false
+    },
+    "2691": {
+      "referencia": "2691",
+      "precio": 189950,
+      "precio_anterior": 199950,
+      "bajada_pct": "- 5%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Campoamor, Superficie Construida 131m2, 5 Habitaciones, 2 Baños.",
+      "habitaciones": "5",
+      "banos": "2",
+      "m2": "131 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/campoamor/10473/30890549/es/",
+      "reservado": false
+    },
     "2737": {
       "referencia": "2737",
       "precio": 149950,
@@ -93,19 +132,6 @@
       "banos": "2",
       "m2": "127 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31157896/es/",
-      "reservado": false
-    },
-    "2734": {
-      "referencia": "2734",
-      "precio": 319950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Paus",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "105 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
       "reservado": false
     },
     "2662": {
@@ -938,19 +964,6 @@
       "banos": "1",
       "m2": "72 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/30917868/es/",
-      "reservado": false
-    },
-    "2691": {
-      "referencia": "2691",
-      "precio": 199950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Campoamor, Superficie Construida 131m2, 5 Habitaciones, 2 Baños.",
-      "habitaciones": "5",
-      "banos": "2",
-      "m2": "131 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/campoamor/10473/30890549/es/",
       "reservado": false
     },
     "2666": {
