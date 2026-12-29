@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-28T12:41:16.109949+00:00",
-  "total_pisos": 134,
+  "fecha": "2026-12-29T00:22:58.064829+00:00",
+  "total_pisos": 135,
   "recuento_completo": true,
   "resumen_diario": "2026-12-28",
   "listings": {
+    "2737": {
+      "referencia": "2737",
+      "precio": 149950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Benalua, Superficie Construida 64m2, 3 Habitaciones, 1 Baño.",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "64 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/31220258/es/",
+      "reservado": false
+    },
     "2705": {
       "referencia": "2705",
       "precio": 139500,
