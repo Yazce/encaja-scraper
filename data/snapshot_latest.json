@@ -1,9 +1,61 @@
 {
-  "fecha": "2026-12-30T11:27:23.835543+00:00",
+  "fecha": "2026-12-30T23:22:22.239050+00:00",
   "total_pisos": 137,
   "recuento_completo": true,
   "resumen_diario": "2026-12-30",
   "listings": {
+    "2721": {
+      "referencia": "2721",
+      "precio": 229000,
+      "precio_anterior": 260000,
+      "bajada_pct": "- 12%",
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Benalua, Superficie Construida 79m2, 3 Habitaciones, 2 Baños.",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "79 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/31115360/es/",
+      "reservado": false
+    },
+    "2644": {
+      "referencia": "2644",
+      "precio": 175000,
+      "precio_anterior": 189950,
+      "bajada_pct": "- 8%",
+      "zona": "Zona Santo Domingo",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "1",
+      "m2": "80 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/santo-domingo/10473/30620194/es/",
+      "reservado": false
+    },
+    "2727": {
+      "referencia": "2727",
+      "precio": 165000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Ciudad de Asís",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "103 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/31140074/es/",
+      "reservado": false
+    },
+    "2734": {
+      "referencia": "2734",
+      "precio": 319950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Paus",
+      "tipo": "Piso en Alicante",
+      "habitaciones": "3",
+      "banos": "2",
+      "m2": "114 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
+      "reservado": false
+    },
     "2730": {
       "referencia": "2730",
       "precio": 239950,
@@ -67,19 +119,6 @@
       "banos": "1",
       "m2": "86 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31107317/es/",
-      "reservado": false
-    },
-    "2734": {
-      "referencia": "2734",
-      "precio": 319950,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Paus",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "105 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/paus/10473/31184250/es/",
       "reservado": false
     },
     "2691": {
@@ -238,19 +277,6 @@
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/30770650/es/",
       "reservado": false
     },
-    "2644": {
-      "referencia": "2644",
-      "precio": 175000,
-      "precio_anterior": 189950,
-      "bajada_pct": "- 8%",
-      "zona": "Zona Santo Domingo",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "1",
-      "m2": "80 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/santo-domingo/10473/30620194/es/",
-      "reservado": false
-    },
     "2714": {
       "referencia": "2714",
       "precio": 135000,
@@ -301,19 +327,6 @@
       "banos": "1",
       "m2": "112 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/virgen-del-remedio-parque-lo-morant/10473/31140206/es/",
-      "reservado": false
-    },
-    "2727": {
-      "referencia": "2727",
-      "precio": 165000,
-      "precio_anterior": null,
-      "bajada_pct": null,
-      "zona": "Zona Ciudad de Asís",
-      "tipo": "Piso en Alicante",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "103 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/ciudad-de-asis/10473/31140074/es/",
       "reservado": false
     },
     "2726": {
@@ -444,19 +457,6 @@
       "banos": "1",
       "m2": "95 m2",
       "url": "https://www.inmoparadise.com/ficha/piso/alicante/carolinas-altas/10473/31115439/es/",
-      "reservado": false
-    },
-    "2721": {
-      "referencia": "2721",
-      "precio": 229000,
-      "precio_anterior": 260000,
-      "bajada_pct": "- 12%",
-      "zona": "",
-      "tipo": "Piso en Alicante situado en la zona de Benalua, Superficie Construida 79m2, 3 Habitaciones, 2 Baños.",
-      "habitaciones": "3",
-      "banos": "2",
-      "m2": "79 m2",
-      "url": "https://www.inmoparadise.com/ficha/piso/alicante/benalua/10473/31115360/es/",
       "reservado": false
     },
     "2720": {
