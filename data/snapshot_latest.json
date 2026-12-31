@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-31T11:46:02.825702+00:00",
-  "total_pisos": 138,
+  "fecha": "2026-12-31T19:15:37.482152+00:00",
+  "total_pisos": 139,
   "recuento_completo": true,
   "resumen_diario": "2026-12-31",
   "listings": {
+    "2743": {
+      "referencia": "2743",
+      "precio": 285000,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "Zona Garbinet-Parque de las Avenidas",
+      "tipo": "Bungalow en Alicante",
+      "habitaciones": "2",
+      "banos": "2",
+      "m2": "150 m2",
+      "url": "https://www.inmoparadise.com/ficha/bungalow/alicante/garbinet-parque-de-las-avenidas/10473/31236535/es/",
+      "reservado": false
+    },
     "2741": {
       "referencia": "2741",
       "precio": 139950,
