@@ -1,9 +1,22 @@
 {
-  "fecha": "2026-12-31T00:45:32.298994+00:00",
-  "total_pisos": 137,
+  "fecha": "2026-12-31T11:46:02.825702+00:00",
+  "total_pisos": 138,
   "recuento_completo": true,
-  "resumen_diario": "2026-12-30",
+  "resumen_diario": "2026-12-31",
   "listings": {
+    "2741": {
+      "referencia": "2741",
+      "precio": 139950,
+      "precio_anterior": null,
+      "bajada_pct": null,
+      "zona": "",
+      "tipo": "Piso en Alicante situado en la zona de Juan XXIII, Superficie Construida 95m2, 4 Habitaciones, 2 Baños.",
+      "habitaciones": "4",
+      "banos": "2",
+      "m2": "95 m2",
+      "url": "https://www.inmoparadise.com/ficha/piso/alicante/juan-xxiii/10473/31233812/es/",
+      "reservado": false
+    },
     "2721": {
       "referencia": "2721",
       "precio": 229000,
